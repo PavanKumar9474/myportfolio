@@ -2,7 +2,6 @@
 
 # 🌐 My Portfolio
 ### 🚀 A Modern Personal Portfolio Website
-
 <p>
 Showcasing my <strong>projects, skills, education, certifications, resume, and professional journey</strong> as a Python Full Stack Developer.
 </p>
@@ -15,7 +14,6 @@ Showcasing my <strong>projects, skills, education, certifications, resume, and p
 </div>
 
 ---
-
 # 📖 Overview
 
 **My Portfolio** is a modern, responsive personal portfolio website developed using **React.js, JavaScript, HTML5, CSS3, and Vite**.
