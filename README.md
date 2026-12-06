@@ -14,7 +14,6 @@ Showcasing my <strong>projects, skills, education, certifications, resume, and p
 
 ---
 # 📖 Overview
-
 **My Portfolio** is a modern, responsive personal portfolio website developed using **React.js, JavaScript, HTML5, CSS3, and Vite**.
 
 The website is designed to showcase my:
