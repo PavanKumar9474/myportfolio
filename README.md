@@ -104,9 +104,7 @@ Technical skills are organized into different categories.
 ---
 
 # 📂 Projects
-
 The portfolio showcases my major projects.
-
 ## 📋 TaskFlow
 
 A task management application designed to help users organize, manage, and track their daily tasks efficiently.
