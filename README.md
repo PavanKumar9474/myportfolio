@@ -69,7 +69,6 @@ It includes:
 - Development journey
 - Technical background
 - Future goals
-
 ---
 
 ## 🛠️ Skills
@@ -287,7 +286,7 @@ A contact form can also be integrated to allow visitors and recruiters to send m
 |---|---|
 | Python | Backend Development |
 | FastAPI | REST API Development |
-| Express.js | Backend/API Development |
+| Express.js | Backend/API Development|
 
 ---
 
