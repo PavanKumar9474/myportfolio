@@ -100,6 +100,7 @@ Technical skills are organized into different categories.
 - GitHub
 - VS Code
 - Postman
+- Docker
 
 ---
 
